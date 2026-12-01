@@ -1,1 +1,2 @@
-console.log("Peanut butter and pickles aren't a dare, they're a deal: brine cuts the richness, crunch rescues the smooth, and one bite proves weird was just flavour being honest.");
+const line = "Apple pie under sharp cheddar isn't wrong: the salt and tang cut the syrupy sweetness, the firm bite answers the soft filling, and the pie ends up tasting more like apples, not less.";
+console.log(line);
